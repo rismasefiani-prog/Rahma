@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelebihan Memasak & Mie Nyemek Telur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #0a0430;
+      --bg2: #2b1055;
+      --bg3: #5b247a;
+      --card: #ffffff;
+      --accent: #b58ded;
+      --muted: #555;
+      --shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    body {
+      font-family: 'Cinzel', serif;
+      background: radial-gradient(circle at top, var(--bg3), var(--bg2) 40%, var(--bg1) 100%);
+      min-height: 100vh;
+      color: #222;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animasi bintang */
+    .stars {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .stars span {
+      position: absolute;
+      width: 2px; height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 4s infinite ease-in-out;
+    }
+    @keyframes twinkle {
+      0%, 100% {opacity: 0.2; transform: scale(0.7);}
+      50% {opacity: 1; transform: scale(1.3);}
+    }
+    .stars span:nth-child(1){top:15%; left:20%; animation-delay:0s;}
+    .stars span:nth-child(2){top:30%; left:70%; animation-delay:1s;}
+    .stars span:nth-child(3){top:50%; left:40%; animation-delay:2s;}
+    .stars span:nth-child(4){top:80%; left:60%; animation-delay:0.5s;}
+    .stars span:nth-child(5){top:65%; left:10%; animation-delay:1.5s;}
+    .stars span:nth-child(6){top:10%; left:85%; animation-delay:2.5s;}
+    .stars span:nth-child(7){top:75%; left:30%; animation-delay:3s;}
+    .stars span:nth-child(8){top:45%; left:90%; animation-delay:0.8s;}
+
+    .container {
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .card {
+      background: var(--card);
+      padding: 22px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    h1,h2,h3 {
+      color: var(--accent);
+      font-family: 'Great Vibes', cursive;
+    }
+    p {margin: 8px 0; line-height: 1.6; font-family: 'Cinzel', serif;}
+    ul,ol {margin: 10px 0 10px 20px;}
+    .meta {color: var(--muted); font-size: 14px;}
+    .tag {background:#eee3ff; color:#5a2a91; padding:6px 10px; border-radius:999px; font-size:13px;}
+    .hasil-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    }
+    .btn {
+      display:inline-block; padding:10px 14px; border-radius:10px;
+      background: var(--accent); color:#fff; text-decoration:none; font-weight:600;
+      margin-top:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+    .btn:hover {opacity:.9;}
+    footer {
+      text-align:center; color:#fff; font-size:13px; margin:30px 0 20px;
+      position: relative; z-index: 1;
+    }
+
+    /* Tambahan Foto Profil di Atas */
+    .profil-foto {
+      text-align: center;
+      margin-top: 30px;
+      position: relative;
+      z-index: 2;
+    }
+    .profil-foto img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 6px solid #b58ded;
+      box-shadow: 0 0 25px rgba(181,141,237,0.9);
+      object-fit: cover;
+      animation: glow 4s infinite alternate;
+    }
+
+    /* Tambahan Biodata */
+    .profil-bio {
+      text-align: center;
+      padding: 30px 20px;
+      background: linear-gradient(135deg, #ffffff, #f3e9ff);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      margin: 30px auto;
+      max-width: 850px;
+    }
+    .profil-bio img {
+      display: none; /* biar foto ganda tidak muncul */
+    }
+    @keyframes glow {
+      0% { box-shadow: 0 0 15px rgba(181,141,237,0.6); }
+      100% { box-shadow: 0 0 35px rgba(255,255,255,0.9); }
+    }
+    .profil-bio h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 34px;
+      color: var(--accent);
+    }
+    .profil-bio p {font-size: 15px;}
+  </style>
+</head>
+<body>
+  <!-- Background bintang -->
+  <div class="stars">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Foto Profil di Atas -->
+  <div class="profil-foto">
+    <img src="rahma.jpg" alt="pia.jpg">
+  </div>
+
+  <!-- Biodata -->
+  <section class="profil-bio">
+    <h1>Rahma Alfiana</h1>
+    <p><strong>NISN:</strong> 7632</p>
+    <p><strong>TTL:</strong> Pekalongan, 17 Oktober 2008</p>
+    <p><strong>Jenis Kelamin:</strong> Perempuan</p>
+    <p><strong>Agama:</strong> Islam</p>
+    <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+    <p><strong>Alamat:</strong> Tangkil Kulon, Kedungwuni, Pekalongan</p>
+    <p><strong>Email:</strong> naapiya792@gmail.com</p>
+    <p><strong>No. HP:</strong> 085870755593</p>
+    <hr style="margin:15px 0; border:0; border-top:1px solid #ddd;">
+    <p><strong>Pendidikan:</strong> SDN Tangkil Kulon → SMP NU Pajomblangan → SMK Ma’arif NU Tirto (Jurusan TKJ)</p>
+    <p><strong>Hobi:</strong> Jalan-jalan</p>
+    <p><strong>Keahlian:</strong> Dasar jaringan komputer & desain kreatif</p>
+    <p><strong>Cita-cita:</strong> Bos Muda</p>
+    <p><strong>Motto:</strong> Kegagalan bukan tujuan akhir, bangkitlah untuk keberhasilan.</p>
+  </section>
+
+  <main class="container">
+    <!-- Tentang Kelebihan -->
+    <section class="card">
+      <h1>Kelebihan dalam Memasak</h1>
+      <p>Saya Rahma memiliki beberapa kelebihan dalam dunia memasak yang membuat saya semakin semangat belajar dan berkreasi:</p>
+      <ul>
+        <li><strong>Kreatif:</strong> Mencoba resep baru dan memodifikasi sesuai selera.</li>
+        <li><strong>Telaten:</strong> Memperhatikan rasa, aroma, dan tampilan makanan.</li>
+        <li><strong>Inovatif:</strong> Mengolah bahan sederhana menjadi hidangan istimewa.</li>
+        <li><strong>Penyajian Indah:</strong> Mampu membuat makanan terlihat menarik.</li>
+      </ul>
+    </section>
+
+    <!-- Resep -->
+    <section class="card">
+      <h2>Resep Mie Nyemek Telur</h2>
+      <p class="meta">Mie nyemek adalah hidangan mie dengan kuah sedikit, gurih, pedas, dan sangat menggugah selera. Ditambah telur membuatnya semakin lezat.</p>
+      
+      <h3>Bahan-bahan:</h3>
+      <ul>
+        <li>2 bungkus mie instan (rasa sesuai selera)</li>
+        <li>2 butir telur</li>
+        <li>3 siung bawang putih, cincang</li>
+        <li>3 siung bawang merah, iris tipis</li>
+        <li>Cabai rawit 5 buah (sesuai selera)</li>
+        <li>Sayur sawi atau kol secukupnya</li>
+        <li>Kecap manis 1 sdm</li>
+        <li>Garam & gula secukupnya</li>
+      </ul>
+
+      <h3>Langkah-langkah:</h3>
+      <ol>
+        <li>Tumis bawang merah, bawang putih, dan cabai hingga harum.</li>
+        <li>Masukkan telur, orak-arik hingga setengah matang.</li>
+        <li>Tambahkan air secukupnya (jangan terlalu banyak, agar nyemek).</li>
+        <li>Masukkan mie instan dan bumbunya, aduk rata.</li>
+        <li>Tambahkan sayuran, kecap, garam, dan gula.</li>
+        <li>Masak hingga matang, sajikan hangat.</li>
+      </ol>
+    </section>
+
+    <!-- Hasil Karya -->
+    <section class="card hasil-card">
+      <h2>Hasil Karya #1 — Mie Nyemek Telur</h2>
+      <img src="mie.jpg" alt="Mie Nyemek Telur">
+      <p class="meta">Mie Nyemek Telur ala Rahma, kuah sedikit gurih pedas, dengan telur orak-arik lembut dan sayuran segar.</p>
+      <a class="btn" href="#">Lihat Detail</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Rahma Alfiana — Website Memasak Mie Nyemek Telur (Tema Fantasi Bintang)</p>
+  </footer>
+</body>
+</html>
